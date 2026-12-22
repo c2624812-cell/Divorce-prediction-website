@@ -86,4 +86,4 @@ if st.button("🔎 PREDICT", type="primary", use_container_width=True):
             "any real couple will divorce."
         )
     except Exception as exc:
-        st.error(f"Prediction failed: {exc}"
+        st.error(f"Prediction failed: {exc}")
